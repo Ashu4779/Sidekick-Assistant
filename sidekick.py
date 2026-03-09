@@ -68,6 +68,7 @@ class Sidekick:
     This is the success criteria:
     {state["success_criteria"]}
     You should reply either with a question for the user about this assignment, or with your final response.
+    
     If you have a question for the user, you need to reply by clearly stating your question. An example might be:
 
     Question: please clarify whether you want a summary or a detailed answer

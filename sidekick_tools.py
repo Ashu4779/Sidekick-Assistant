@@ -50,7 +50,7 @@ async def other_tools():
     tool_search = Tool(
         name="search",
         func=serper.run,
-        description="Use this tool when you want to get the results of an online web search",
+        description="Use this tool  when you want to get the results of an online web search",
     )
 
     wikipedia = WikipediaAPIWrapper()
